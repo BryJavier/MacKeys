@@ -177,3 +177,7 @@ Run the tests (two commands):
 ```powershell
 .\tests.exe
 ```
+
+## License
+
+[MIT](LICENSE): free to use, change and share.
