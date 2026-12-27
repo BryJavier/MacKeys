@@ -352,6 +352,7 @@ EVERYDAY
   Cmd + C V X Z A S F    copy, paste, cut, undo, select all, save, find
   Cmd + T W N R L        new tab, close tab, new window, reload, address bar
   Cmd + Shift + Z        redo
+  Cmd + Shift + C        clipboard history
   Cmd + click            Ctrl + click
 
 APPS AND WINDOWS

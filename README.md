@@ -59,6 +59,7 @@ The icon is **blue** in Mac layout and **grey** in Windows layout.
 | Press | What it does |
 |---|---|
 | Cmd + C / X / V | Copy / cut / paste |
+| Cmd + Shift + C | Clipboard history (click **Turn on** the first time) |
 | Cmd + Z | Undo |
 | Cmd + Shift + Z | Redo |
 | Cmd + A | Select all |

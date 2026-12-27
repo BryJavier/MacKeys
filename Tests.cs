@@ -126,6 +126,8 @@ internal static class Tests
         Check("app switcher", o, "+cmd +tab -tab +tab -tab -cmd", "+ctrl -ctrl +alt +tab -tab +tab -tab -alt");
         Check("quit", o, "+cmd +q -q -cmd", "+ctrl -ctrl +alt +f4 -f4 -alt +ctrl -ctrl");
         Check("redo", o, "+cmd +shift +z -z -shift -cmd", "+ctrl +shift -shift +y -y +shift -shift -ctrl");
+        Check("clipboard history", o, "+cmd +shift +c -c -shift -cmd",
+            "+ctrl +shift -shift -ctrl +win +v -v -win +shift +ctrl -shift -ctrl");
         Check("spotlight", o, "+cmd +space -space -cmd", "+ctrl -ctrl +win -win +ctrl -ctrl");
         Check("snip", o, "+cmd +shift +4 -4 -shift -cmd", "+ctrl +shift -ctrl +win +s -s -win +ctrl -shift -ctrl");
         Check("terminal copy", t, "+cmd +c -c -cmd", "+ctrl +ins -ins -ctrl");

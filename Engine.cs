@@ -224,6 +224,7 @@ namespace MacKeys
             if (shift)
             {
                 if (vk == 'Z') { Chord(r, 'Y', Vk.LCtrl); return true; }
+                if (vk == 'C') { if (!repeat) Chord(r, 'V', Vk.LWin); return true; } // clipboard history
                 if (vk == '3') { Chord(r, Vk.PrintScreen, Vk.LWin); return true; }
                 if (vk == '4' || vk == '5') { Chord(r, 'S', Vk.LWin, Vk.LShift); return true; }
                 if (app == AppKind.Browser || app == AppKind.Terminal)
